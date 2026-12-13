@@ -3,7 +3,7 @@ FROM node:lts-bookworm AS builder
 
 WORKDIR /app
 
-COPY package*.json ./
+COPY package*.json .npmrc ./
 COPY worker/package*.json ./worker/
 
 RUN npm ci
